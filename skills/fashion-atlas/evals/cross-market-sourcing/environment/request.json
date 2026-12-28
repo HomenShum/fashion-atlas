@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "as_of": "2026-01-08",
+  "fresh_cutoff": "2026-01-06",
+  "reference": {
+    "model": "Arc Kettle 17",
+    "colorway": "ink-bone",
+    "category": "low-top sneaker",
+    "required_cues": ["two-tone ink-bone", "looped cord over upper", "paired angular heel apertures"],
+    "preferences": ["minimal wordmark"]
+  },
+  "allow_analogues": true,
+  "allow_resale": true,
+  "require_returns": true,
+  "foot_length_cm": 26.7,
+  "destination": "US synthetic destination",
+  "cap_usd_cents": 16000,
+  "fx": {"CNY_to_USD": "0.14", "date": "2026-01-08", "source": "synthetic frozen FX"},
+  "cost_components": ["item", "shipping", "tax", "duty", "mandatory_fee"],
+  "note": "All amounts in stated currency; discounts already included; all costs relate to the same synthetic destination. Foot-fit intervals specifically indicate accepted foot length, not insole length. Source cards with date older than cutoff make price and availability stale. A size button alone is not stock evidence."
+}

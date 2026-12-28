@@ -6,4 +6,4 @@ Fashion Atlas is a substantially rewritten adaptation. It retains the organizing
 
 Documentation and skill material are available under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode . Attribute both the upstream work and this adaptation when reusing adapted material, link the license, and mark changes. No additional restrictions are imposed by this notice.
 
-Original code in scripts/ and tests/ is MIT licensed (LICENSE-CODE). Third-party images and model weights are not included or relicensed.
+Original code in scripts/, tests/, and executable verification and reference-solution code under skills/fashion-atlas/evals/ is MIT licensed (LICENSE-CODE). Synthetic evidence, examples and rubrics are documentation. Third-party images and model weights are not included or relicensed.
