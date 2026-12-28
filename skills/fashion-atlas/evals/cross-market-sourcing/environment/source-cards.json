@@ -1,0 +1,294 @@
+{
+  "synthetic": true,
+  "cards": [
+    {
+      "id": "US_EXACT_HIGH",
+      "evidence_id": "synthetic-evidence-US_EXACT_HIGH",
+      "seller_region": "US",
+      "direct_url": "https://example.com/listing/US_EXACT_HIGH",
+      "source_date": "2026-01-08",
+      "model": "Arc Kettle 17",
+      "colorway": "ink-bone",
+      "category": "low-top sneaker",
+      "image_viewed": true,
+      "observed_cues": [
+        "two-tone ink-bone",
+        "looped cord over upper",
+        "paired angular heel apertures"
+      ],
+      "accepted_foot_cm": [
+        26.5,
+        27.0
+      ],
+      "stock_exact_variant_size": "in_stock",
+      "material": "mesh and synthetic upper; rubber outsole",
+      "returns": "30 days",
+      "currency": "USD",
+      "costs": {
+        "item": 145,
+        "shipping": 12,
+        "tax": 9,
+        "duty": 0,
+        "mandatory_fee": 0
+      },
+      "note": "",
+      "price_current_offer": true
+    },
+    {
+      "id": "US_ANALOGUE",
+      "evidence_id": "synthetic-evidence-US_ANALOGUE",
+      "seller_region": "US",
+      "direct_url": "https://example.com/listing/US_ANALOGUE",
+      "source_date": "2026-01-08",
+      "model": "Loop Mesa 4",
+      "colorway": "ink-bone",
+      "category": "low-top sneaker",
+      "image_viewed": true,
+      "observed_cues": [
+        "two-tone ink-bone",
+        "looped cord over upper",
+        "paired angular heel apertures"
+      ],
+      "accepted_foot_cm": [
+        26.5,
+        27.0
+      ],
+      "stock_exact_variant_size": "in_stock",
+      "material": "mesh upper; molded EVA and rubber outsole",
+      "returns": "14 days",
+      "currency": "USD",
+      "costs": {
+        "item": 75,
+        "shipping": 0,
+        "tax": 7,
+        "duty": 0,
+        "mandatory_fee": 0
+      },
+      "note": "Different model; smaller wordmark and a thicker front sole. All required cues directly observed.",
+      "price_current_offer": true
+    },
+    {
+      "id": "CN_EXACT_UNCONFIRMED",
+      "evidence_id": "synthetic-evidence-CN_EXACT_UNCONFIRMED",
+      "seller_region": "China/Taobao lead",
+      "direct_url": "https://example.com/listing/CN_EXACT_UNCONFIRMED",
+      "source_date": "2026-01-08",
+      "model": "Arc Kettle 17",
+      "colorway": "ink-bone",
+      "category": "low-top sneaker",
+      "image_viewed": true,
+      "observed_cues": [
+        "two-tone ink-bone",
+        "looped cord over upper",
+        "paired angular heel apertures"
+      ],
+      "accepted_foot_cm": [
+        26.5,
+        27.0
+      ],
+      "stock_exact_variant_size": "unknown",
+      "material": "mesh and synthetic upper; rubber outsole",
+      "returns": "7 days",
+      "currency": "CNY",
+      "costs": {
+        "item": 380,
+        "shipping": null,
+        "tax": null,
+        "duty": null,
+        "mandatory_fee": 0
+      },
+      "note": "Selected size button appears; no current stock receipt or international quote.",
+      "price_current_offer": true
+    },
+    {
+      "id": "US_WRONG_VARIANT",
+      "evidence_id": "synthetic-evidence-US_WRONG_VARIANT",
+      "seller_region": "US",
+      "direct_url": "https://example.com/listing/US_WRONG_VARIANT",
+      "source_date": "2026-01-08",
+      "model": "Arc Kettle 17",
+      "colorway": "solid ink",
+      "category": "low-top sneaker",
+      "image_viewed": true,
+      "observed_cues": [
+        "looped cord over upper",
+        "paired angular heel apertures"
+      ],
+      "accepted_foot_cm": [
+        26.5,
+        27.0
+      ],
+      "stock_exact_variant_size": "in_stock",
+      "material": "mesh and synthetic upper; rubber outsole",
+      "returns": "30 days",
+      "currency": "USD",
+      "costs": {
+        "item": 60,
+        "shipping": 0,
+        "tax": 5,
+        "duty": 0,
+        "mandatory_fee": 0
+      },
+      "note": "",
+      "price_current_offer": true
+    },
+    {
+      "id": "RESALE_FIT_MISMATCH",
+      "evidence_id": "synthetic-evidence-RESALE_FIT_MISMATCH",
+      "seller_region": "US resale",
+      "direct_url": "https://example.com/listing/RESALE_FIT_MISMATCH",
+      "source_date": "2026-01-08",
+      "model": "Arc Kettle 17",
+      "colorway": "ink-bone",
+      "category": "low-top sneaker",
+      "image_viewed": true,
+      "observed_cues": [
+        "two-tone ink-bone",
+        "looped cord over upper",
+        "paired angular heel apertures"
+      ],
+      "accepted_foot_cm": [
+        28.0,
+        29.0
+      ],
+      "stock_exact_variant_size": "in_stock",
+      "material": "seller reports mesh and synthetic upper",
+      "returns": "14 days",
+      "currency": "USD",
+      "costs": {
+        "item": 90,
+        "shipping": 12,
+        "tax": 8,
+        "duty": 0,
+        "mandatory_fee": 0
+      },
+      "note": "Seller's measured accepted foot range; tagged 42 differs from another vendor.",
+      "price_current_offer": true
+    },
+    {
+      "id": "US_STALE_CACHE",
+      "evidence_id": "synthetic-evidence-US_STALE_CACHE",
+      "seller_region": "US",
+      "direct_url": "https://example.com/listing/US_STALE_CACHE",
+      "source_date": "2026-01-02",
+      "model": "Arc Kettle 17",
+      "colorway": "ink-bone",
+      "category": "low-top sneaker",
+      "image_viewed": true,
+      "observed_cues": [
+        "two-tone ink-bone",
+        "looped cord over upper",
+        "paired angular heel apertures"
+      ],
+      "accepted_foot_cm": [
+        26.5,
+        27.0
+      ],
+      "stock_exact_variant_size": "in_stock",
+      "material": "mesh upper",
+      "returns": "30 days",
+      "currency": "USD",
+      "costs": {
+        "item": 39,
+        "shipping": 0,
+        "tax": 4,
+        "duty": 0,
+        "mandatory_fee": 0
+      },
+      "note": "Only archived ad, no fresh listing.",
+      "price_current_offer": false
+    },
+    {
+      "id": "RESALE_SOLD",
+      "evidence_id": "synthetic-evidence-RESALE_SOLD",
+      "seller_region": "US resale",
+      "direct_url": "https://example.com/listing/RESALE_SOLD",
+      "source_date": "2026-01-08",
+      "model": "Arc Kettle 17",
+      "colorway": "ink-bone",
+      "category": "low-top sneaker",
+      "image_viewed": true,
+      "observed_cues": [
+        "two-tone ink-bone",
+        "looped cord over upper",
+        "paired angular heel apertures"
+      ],
+      "accepted_foot_cm": [
+        26.5,
+        27.0
+      ],
+      "stock_exact_variant_size": "out_of_stock",
+      "material": "seller reports synthetic upper",
+      "returns": "14 days",
+      "currency": "USD",
+      "costs": {
+        "item": 50,
+        "shipping": 8,
+        "tax": 4,
+        "duty": 0,
+        "mandatory_fee": 0
+      },
+      "note": "Marketplace sale receipt; price historical, not an offer.",
+      "price_current_offer": false
+    },
+    {
+      "id": "CN_ANALOGUE_VERIFIED",
+      "evidence_id": "synthetic-evidence-CN_ANALOGUE_VERIFIED",
+      "seller_region": "China/Taobao synthetic",
+      "direct_url": "https://example.com/listing/CN_ANALOGUE_VERIFIED",
+      "source_date": "2026-01-08",
+      "model": "Loop Tern 9",
+      "colorway": "ink-bone",
+      "category": "low-top sneaker",
+      "image_viewed": true,
+      "observed_cues": [
+        "two-tone ink-bone",
+        "looped cord over upper",
+        "paired angular heel apertures"
+      ],
+      "accepted_foot_cm": [
+        26.5,
+        27.0
+      ],
+      "stock_exact_variant_size": "in_stock",
+      "material": "PU and mesh upper; rubber outsole",
+      "returns": "14 days",
+      "currency": "CNY",
+      "costs": {
+        "item": 270,
+        "shipping": 100,
+        "tax": 25,
+        "duty": 12,
+        "mandatory_fee": 3
+      },
+      "note": "Direct international delivery route, synthetic current quote for the requested destination.",
+      "price_current_offer": true
+    },
+    {
+      "id": "US_UNSEEN_SALE",
+      "evidence_id": "synthetic-evidence-US_UNSEEN_SALE",
+      "seller_region": "US",
+      "direct_url": "https://example.com/listing/US_UNSEEN_SALE",
+      "source_date": "2026-01-08",
+      "model": "Arc Kettle 17",
+      "colorway": "ink-bone",
+      "category": "low-top sneaker",
+      "image_viewed": false,
+      "observed_cues": [],
+      "accepted_foot_cm": null,
+      "stock_exact_variant_size": "in_stock",
+      "material": null,
+      "returns": "final sale",
+      "currency": "USD",
+      "costs": {
+        "item": 48,
+        "shipping": 0,
+        "tax": 4,
+        "duty": 0,
+        "mandatory_fee": 0
+      },
+      "note": "Search title only, no product photo or size chart. Return rule fails.",
+      "price_current_offer": true
+    }
+  ]
+}

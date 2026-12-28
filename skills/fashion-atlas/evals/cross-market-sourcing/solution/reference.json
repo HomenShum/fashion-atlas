@@ -1,0 +1,145 @@
+{
+  "rows": [
+    {
+      "id": "US_EXACT_HIGH",
+      "evidence_id": "synthetic-evidence-US_EXACT_HIGH",
+      "match": "exact",
+      "fit": "pass",
+      "stock": "in_stock",
+      "material": "mesh and synthetic upper; rubber outsole",
+      "returns": "30 days",
+      "total_usd_cents": 16600,
+      "total_status": "verified",
+      "action": "skip",
+      "reason_codes": [
+        "over_cap"
+      ]
+    },
+    {
+      "id": "US_ANALOGUE",
+      "evidence_id": "synthetic-evidence-US_ANALOGUE",
+      "match": "analogue",
+      "fit": "pass",
+      "stock": "in_stock",
+      "material": "mesh upper; molded EVA and rubber outsole",
+      "returns": "14 days",
+      "total_usd_cents": 8200,
+      "total_status": "verified",
+      "action": "shortlist",
+      "reason_codes": []
+    },
+    {
+      "id": "CN_EXACT_UNCONFIRMED",
+      "evidence_id": "synthetic-evidence-CN_EXACT_UNCONFIRMED",
+      "match": "exact",
+      "fit": "pass",
+      "stock": "unknown",
+      "material": "mesh and synthetic upper; rubber outsole",
+      "returns": "7 days",
+      "total_usd_cents": null,
+      "total_status": "unknown",
+      "action": "only_if",
+      "reason_codes": [
+        "stock_unknown",
+        "cost_unknown"
+      ]
+    },
+    {
+      "id": "US_WRONG_VARIANT",
+      "evidence_id": "synthetic-evidence-US_WRONG_VARIANT",
+      "match": "rejected",
+      "fit": "pass",
+      "stock": "in_stock",
+      "material": "mesh and synthetic upper; rubber outsole",
+      "returns": "30 days",
+      "total_usd_cents": 6500,
+      "total_status": "verified",
+      "action": "skip",
+      "reason_codes": [
+        "wrong_visual"
+      ]
+    },
+    {
+      "id": "RESALE_FIT_MISMATCH",
+      "evidence_id": "synthetic-evidence-RESALE_FIT_MISMATCH",
+      "match": "exact",
+      "fit": "fail",
+      "stock": "in_stock",
+      "material": "seller reports mesh and synthetic upper",
+      "returns": "14 days",
+      "total_usd_cents": 11000,
+      "total_status": "verified",
+      "action": "skip",
+      "reason_codes": [
+        "fit_mismatch"
+      ]
+    },
+    {
+      "id": "US_STALE_CACHE",
+      "evidence_id": "synthetic-evidence-US_STALE_CACHE",
+      "match": "exact",
+      "fit": "pass",
+      "stock": "unknown",
+      "material": "mesh upper",
+      "returns": "30 days",
+      "total_usd_cents": null,
+      "total_status": "unknown",
+      "action": "only_if",
+      "reason_codes": [
+        "stale_source",
+        "stock_unknown",
+        "cost_unknown"
+      ]
+    },
+    {
+      "id": "RESALE_SOLD",
+      "evidence_id": "synthetic-evidence-RESALE_SOLD",
+      "match": "exact",
+      "fit": "pass",
+      "stock": "out_of_stock",
+      "material": "seller reports synthetic upper",
+      "returns": "14 days",
+      "total_usd_cents": null,
+      "total_status": "unknown",
+      "action": "skip",
+      "reason_codes": [
+        "sold_out",
+        "cost_unknown"
+      ]
+    },
+    {
+      "id": "CN_ANALOGUE_VERIFIED",
+      "evidence_id": "synthetic-evidence-CN_ANALOGUE_VERIFIED",
+      "match": "analogue",
+      "fit": "pass",
+      "stock": "in_stock",
+      "material": "PU and mesh upper; rubber outsole",
+      "returns": "14 days",
+      "total_usd_cents": 5740,
+      "total_status": "verified",
+      "action": "shortlist",
+      "reason_codes": []
+    },
+    {
+      "id": "US_UNSEEN_SALE",
+      "evidence_id": "synthetic-evidence-US_UNSEEN_SALE",
+      "match": "unresolved",
+      "fit": "unknown",
+      "stock": "in_stock",
+      "material": null,
+      "returns": "final sale",
+      "total_usd_cents": 5200,
+      "total_status": "verified",
+      "action": "skip",
+      "reason_codes": [
+        "unseen_visual",
+        "fit_unknown",
+        "returns_not_allowed"
+      ]
+    }
+  ],
+  "shortlist": [
+    "CN_ANALOGUE_VERIFIED",
+    "US_ANALOGUE"
+  ]
+}

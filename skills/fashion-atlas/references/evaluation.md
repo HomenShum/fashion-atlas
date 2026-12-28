@@ -13,3 +13,6 @@ Required counterexamples:
 8. Belt variant → same outfit/pose/shoes so comparison isolates belt effect.
 
 Only assert a successful integration after actual execution with traces/outputs. This repository provides a workflow, not autonomous shopping infrastructure.
+
+## Cross-market sourcing regression
+The [synthetic sourcing task](../evals/cross-market-sourcing/instruction.md) freezes source cards and grades each exact/analogue/unknown/rejected decision independently of written style. Run the local no-op, reference and adversarial tests described in the repository README. This is a claim-handling regression, not a visual or live shopping benchmark.
